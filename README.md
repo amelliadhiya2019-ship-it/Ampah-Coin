@@ -4,7 +4,6 @@
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-2A6A48?style=for-the-badge)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-4E8D68?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-UAS%20PBO%20TI324-success?style=for-the-badge)
 
 # 🌿 Ampah Coin
 
@@ -41,10 +40,6 @@ Proyek UAS Pemrograman Berorientasi Objek (TI324), Teknik Informatika, Sekolah T
 **Aplikasi yang berjalan** (diambil di Linux; di Windows font memakai Segoe UI):
 
 ![Tampilan aplikasi](docs/tampilan_aplikasi.png)
-
-**Desain acuan** (Google Stitch):
-
-![Desain acuan](screen.png)
 
 ## 📁 Struktur Folder
 
@@ -172,19 +167,6 @@ Langkah aman:
 ```bat
 python -m unittest -v
 ```
-
-## 🎥 Video Demo UAS
-
-Durasi minimal 15 menit. Sesuaikan waktu dengan hasil rekaman sebelum ditempel ke deskripsi YouTube.
-
-| Timestamp | Segmen | Yang ditunjukkan |
-|---|---|---|
-| 00:00 | Perkenalan dan Struktur Folder | Nama, NIM, tema Bank Sampah, file modular |
-| 00:45 | Class, Inheritance, Abstraction | ABC, `@abstractmethod`, 2 subclass, property, dunder |
-| 10:00 | Collections dan Custom Exception | list/dictionary of objects, exception, `try-except-else-finally` |
-| 15:00 | GUI Tkinter dan Database | `AplikasiGUI` memanggil method `Database` |
-| 20:15 | Demo dan Uji Error | Tambah, Ubah, Hapus, Export, input salah |
-
 ## 📄 Lisensi
 
 [MIT](LICENSE)
