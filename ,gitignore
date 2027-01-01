@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+installer_output/
+UAS_PBO_*.zip
+*.xlsx
