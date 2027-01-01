@@ -10,15 +10,6 @@
 
 **Sistem Pencatatan Setoran Bank Sampah**: aplikasi desktop, satu alur CRUD, tanpa login.
 
-[📦 Unduh](#-unduh) • [✨ Fitur](#-fitur) • [🖼️ Cuplikan](#️-cuplikan) • [🚀 Instalasi](#-instalasi) • [🎥 Video Demo](#-video-demo-uas)
-
-## 📦 Unduh
-
-[![Download untuk Windows](https://img.shields.io/badge/Download_untuk_Windows-AmpahCoin.exe-2A6A48?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest/download/AmpahCoin.exe)
-[![Download Source Code](https://img.shields.io/badge/Download_Source_Code-ZIP-4E8D68?style=for-the-badge&logo=github&logoColor=white)](../../archive/refs/heads/main.zip)
-
-File `.exe` bisa langsung dijalankan tanpa memasang Python. Jika muncul peringatan Windows, baca [SmartScreen dan Antivirus](#️-windows-smartscreen-dan-antivirus).
-
 </div>
 
 Nama **"Ampah"** diambil dari bahasa Dayak. Dipadukan dengan **"Coin"**, karena setiap setoran sampah dikonversi menjadi rupiah dan poin.
