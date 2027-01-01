@@ -33,10 +33,6 @@ Proyek UAS Pemrograman Berorientasi Objek (TI324), Teknik Informatika, Sekolah T
 
 ![Tampilan aplikasi](docs/tampilan_aplikasi.png)
 
-**Desain acuan** (Google Stitch):
-
-![Desain acuan](screen.png)
-
 ## 📁 Struktur Folder
 
 ```text
@@ -163,18 +159,6 @@ Langkah aman:
 ```bat
 python -m unittest -v
 ```
-
-## 🎥 Video Demo UAS
-
-Durasi minimal 15 menit. Sesuaikan waktu dengan hasil rekaman sebelum ditempel ke deskripsi YouTube.
-
-| Timestamp | Segmen | Yang ditunjukkan |
-|---|---|---|
-| 00:00 | Perkenalan dan Struktur Folder | Nama, NIM, tema Bank Sampah, file modular |
-| 00:45 | Class, Inheritance, Abstraction | ABC, `@abstractmethod`, 2 subclass, property, dunder |
-| 10:00 | Collections dan Custom Exception | list/dictionary of objects, exception, `try-except-else-finally` |
-| 15:00 | GUI Tkinter dan Database | `AplikasiGUI` memanggil method `Database` |
-| 20:15 | Demo dan Uji Error | Tambah, Ubah, Hapus, Export, input salah |
 
 ## 📄 Lisensi
 
